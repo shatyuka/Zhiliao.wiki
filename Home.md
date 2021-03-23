@@ -37,9 +37,11 @@
 - 自定义过滤
 
 # 使用说明
-知了是知乎的一个Xposed模块，需要安装Xposed框架并激活知了。(需root)
+知了是知乎的一个Xposed模块，需要安装Xposed框架并激活知了。
 
-太极·阴、Xpatch等需要重新打包的Xposed实现会破坏知乎的签名验证，导致知乎崩溃，暂时无解。
+~~太极·阴、Xpatch等需要重新打包的Xposed实现会破坏知乎的签名验证，导致知乎崩溃，暂时无解。~~
+
+21.03.19更新：支持Xpatch。其他免root方式未测试。
 
 # 已知Bug
 - [x] ~~自定义过滤输入法不会自动收起~~ [#1](https://github.com/shatyuka/Zhiliao/issues/1)
