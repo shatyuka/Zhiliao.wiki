@@ -26,6 +26,7 @@
 - 直接打开外部链接
 - 禁止切换色彩模式
 - 显示卡片类别
+- 状态栏沉浸
 - 移除直播按钮
 - 不显示小红点
 - 隐藏会员卡片
@@ -46,6 +47,8 @@
 # 已知Bug
 - [x] ~~自定义过滤输入法不会自动收起~~ [#1](https://github.com/shatyuka/Zhiliao/issues/1)
 - [x] ~~热更新可能会导致模块失效~~ [#2](https://github.com/shatyuka/Zhiliao/issues/2)
+- [x] ~~最常访问去小红点失效~~ [#10](https://github.com/shatyuka/Zhiliao/issues/10)
+- [x] ~~左右划切换回答失效~~ [#11](https://github.com/shatyuka/Zhiliao/issues/11)
 
 # FAQ
 - **知了主界面提示未激活？知乎看不到设置？功能无效？**
