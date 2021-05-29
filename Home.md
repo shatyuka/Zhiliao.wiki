@@ -18,6 +18,10 @@
 
 21.03.19更新：支持Xpatch，LSPatch。其他免root方式未测试。
 
+21.05.29更新：支持Xpatch内置模块。
+
+[Xpatch使用说明](https://github.com/WindySha/Xpatch)
+
 # 已知Bug
 - [x] ~~自定义过滤输入法不会自动收起~~ [#1](https://github.com/shatyuka/Zhiliao/issues/1)
 - [x] ~~热更新可能会导致模块失效~~ [#2](https://github.com/shatyuka/Zhiliao/issues/2)
